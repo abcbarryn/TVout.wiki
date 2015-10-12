@@ -3,7 +3,7 @@ These Pages describe how to use TVout; containing everything from content creati
 
 # Articles
 
-* Example Sketches
+* [Example Sketches](https://github.com/abcbarryn/arduino-tvout/wiki/Example-Sketches)
 * Updating Programs for 1.0
 * Hardware Setup
 * DataCreation
