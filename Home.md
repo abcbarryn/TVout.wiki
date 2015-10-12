@@ -8,3 +8,5 @@ These Pages describe how to use TVout; containing everything from content creati
 * [Hardware Setup](https://github.com/abcbarryn/arduino-tvout/wiki/Hardware-Setup)
 * [DataCreation](https://code.google.com/p/arduino-tvout/wiki/DataCreation)
 * [Functional Description](https://code.google.com/p/arduino-tvout/wiki/FunctionalDescription)
+
+I can be contacted for questions or comments at: T V o u t @ A M o b i l e D e v i c e . c o m
