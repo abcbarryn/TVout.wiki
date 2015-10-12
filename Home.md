@@ -3,9 +3,9 @@ These Pages describe how to use TVout; containing everything from content creati
 
 # Articles
 
-* [Example Sketches](https://github.com/abcbarryn/arduino-tvout/wiki/Example-Sketches)
-* [Updating Programs for 1.0](https://github.com/abcbarryn/arduino-tvout/wiki/Updating-Programs-for-1.0)
-* [Hardware Setup](https://github.com/abcbarryn/arduino-tvout/wiki/Hardware-Setup)
+* [Example Sketches](https://github.com/abcbarryn/TVout/wiki/Example-Sketches)
+* [Updating Programs for 1.0](https://github.com/abcbarryn/TVout/wiki/Updating-Programs-for-1.0)
+* [Hardware Setup](https://github.com/abcbarryn/TVout/wiki/Hardware-Setup)
 * [DataCreation](https://code.google.com/p/arduino-tvout/wiki/DataCreation)
 * [Functional Description](https://code.google.com/p/arduino-tvout/wiki/FunctionalDescription)
 
